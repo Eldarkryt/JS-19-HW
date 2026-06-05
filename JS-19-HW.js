@@ -12,8 +12,3 @@
 
 const input = document.querySelector('#validation-input');
 
-if (data-length <= 6) {
-    input.style.border = "green";
-} else {
-    input.style.border = 'red';
-}
